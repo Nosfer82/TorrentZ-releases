@@ -6,14 +6,21 @@ A light torrent program for Windows with no ads, a clean glass window, and rules
 
 ![A torrent downloading, with its pieces](pictures/pieces.png)
 
-## Download
+## Install
 
-From [Releases](https://github.com/Nosfer82/TorrentZ-releases/releases/latest):
+You need Windows 10 or 11 (64-bit).
 
-- `TorrentZ-Setup.exe` installs it for your user, without administrator rights.
-- `TorrentZ-portable.zip` runs from any folder.
+1. Download **TorrentZ-Setup.exe** from [Releases](../../releases/latest).
+2. Open it and press **Install**. It needs no administrator rights and makes a shortcut on the desktop and in the Start menu.
+3. Windows may say "Windows protected your PC", because the program is not signed. Press **More info**, then **Run anyway**.
 
-For Windows 10 and 11, 64-bit. This is an early version (0.1.0). The program is not signed with a paid certificate, so Windows may show "Windows protected your PC" the first time. Choose **More info**, then **Run anyway**. The download page lists SHA-256 sums, so you can check your file.
+**Without installing:** download `TorrentZ-portable.zip`, unpack all of it, for example on a USB stick, and open `TorrentZ.exe`. Its settings stay in the same folder.
+
+**First start:** Windows asks once which program opens torrent files and magnet links; choose TorrentZ. It can bring your list over from μTorrent.
+
+**Update:** close TorrentZ and open the newer `TorrentZ-Setup.exe`; your settings stay. **Remove:** Windows Settings > Apps > TorrentZ.
+
+*Εγκατάσταση: κατέβασε το TorrentZ-Setup.exe από τα [Releases](../../releases/latest), άνοιξέ το και πάτησε «Εγκατάσταση». Αν τα Windows δείξουν προειδοποίηση, πάτησε «Περισσότερες πληροφορίες» και «Εκτέλεση ούτως ή άλλως». Τα Windows ρωτούν μία φορά ποιο πρόγραμμα ανοίγει τα torrent· διάλεξε το TorrentZ.*
 
 ## What it can do
 
@@ -78,6 +85,12 @@ Greek or English; light, dark or as Windows; tinted, clear or solid glass; roomy
 
 The torrents in the pictures are test files.
 
+## AI agents
+
+`TorrentZ.exe --mcp` is an MCP server: agents such as Claude can use the program through it, with nothing else to install. In an agent's settings: `{"mcpServers": {"torrentz": {"command": "C:\\path\\TorrentZ.exe", "args": ["--mcp"]}}}`.
+
+It passes the agent's wishes on to the TorrentZ that is running, through a private pipe of Windows that no web page or other PC can reach. Agents can see the list and details, look at a torrent before adding it, start, stop, limit, move and check. Removing first says what would go, and files only go to the Recycle Bin. They never get the personal addresses of your sites, and cannot make TorrentZ ask a site more often.
+
 ## Good to know
 - Not there yet: choosing one network, such as a VPN, for all traffic. If a VPN drops, TorrentZ goes on over the normal connection.
 - Not there yet: download queues, a timetable for speed limits, and RSS.
@@ -86,6 +99,13 @@ The torrents in the pictures are test files.
 ## Use it responsibly
 Share only what you have the right to share. Some private sites accept only programs on their own list: check their rules before using a new program there.
 
-## Licence
+## Licence and legal
 
-TorrentZ is free to use; the source code is not published. See [LICENSE](LICENSE), and [Licenses.txt](Licenses.txt) for the open-source parts inside it.
+Copyright (c) 2026 Nosfer82. TorrentZ is free to use, privately and at work; the source code is not published. The terms are in [LICENSE](LICENSE), the licences of the open-source parts inside it in [Licenses.txt](Licenses.txt).
+
+- **No warranty.** As far as the law allows, TorrentZ is provided "as is", and its author is not liable for damage or lost data that comes from using it. Rights that the law gives you as a consumer stay as they are.
+- **What you share is your responsibility.** Download and share only what you have the right to. TorrentZ contains no torrents, no search and no list of sites, and does not encourage breaking copyright or the rules of a site.
+- **Privacy.** Torrents work by connecting to others: the sites and the people who share the same torrent see your internet address. TorrentZ has no account and reports nothing to its maker.
+- **Names and trademarks.** Windows is a trademark of Microsoft; μTorrent, VLC, mpv, libtorrent, Claude and other names belong to their owners. They are named only to say what TorrentZ works with or can be used instead of. TorrentZ is not made by, connected with or approved by any of them, or by any torrent site.
+
+*Το TorrentZ είναι δωρεάν και παρέχεται «ως έχει», χωρίς εγγύηση, στο μέτρο που το επιτρέπει ο νόμος. Κατέβαζε και μοιράζου μόνο όσα έχεις δικαίωμα· η ευθύνη είναι δική σου. Οι ιστότοποι και όσοι μοιράζονται το ίδιο torrent βλέπουν τη διεύθυνση IP σου. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους· δεν υπάρχει σχέση ή έγκριση από αυτούς.*
