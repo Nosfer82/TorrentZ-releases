@@ -1,0 +1,9 @@
+# Local builds and packages
+*.zip
+*.exe
+*.msi
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
