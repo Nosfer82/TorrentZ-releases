@@ -18,7 +18,7 @@ You need Windows 10 or 11 (64-bit).
 
 **First start:** Windows asks once which program opens torrent files and magnet links; choose TorrentZ. It can bring your list over from μTorrent.
 
-**Update:** close TorrentZ and open the newer `TorrentZ-Setup.exe`; your settings stay. **Remove:** Windows Settings > Apps > TorrentZ.
+**Update:** TorrentZ tells you when a new version is out and installs it when you press Update; your list and settings stay. A portable copy opens this page instead. **Remove:** Windows Settings > Apps > TorrentZ.
 
 *Εγκατάσταση: κατέβασε το TorrentZ-Setup.exe από τα [Releases](../../releases/latest), άνοιξέ το και πάτησε «Εγκατάσταση». Αν τα Windows δείξουν προειδοποίηση, πάτησε «Περισσότερες πληροφορίες» και «Εκτέλεση ούτως ή άλλως». Τα Windows ρωτούν μία φορά ποιο πρόγραμμα ανοίγει τα torrent· διάλεξε το TorrentZ.*
 
@@ -105,7 +105,7 @@ Copyright (c) 2026 Nosfer82. TorrentZ is free to use, privately and at work; the
 
 - **No warranty.** As far as the law allows, TorrentZ is provided "as is", and its author is not liable for damage or lost data that comes from using it. Rights that the law gives you as a consumer stay as they are.
 - **What you share is your responsibility.** Download and share only what you have the right to. TorrentZ contains no torrents, no search and no list of sites, and does not encourage breaking copyright or the rules of a site.
-- **Privacy.** Torrents work by connecting to others: the sites and the people who share the same torrent see your internet address. TorrentZ has no account and reports nothing to its maker.
+- **Privacy.** Torrents work by connecting to others: the sites and the people who share the same torrent see your internet address. TorrentZ has no account and reports nothing to its maker. Once a day it asks GitHub whether there is a new version, which Settings can turn off.
 - **Names and trademarks.** Windows is a trademark of Microsoft; μTorrent, VLC, mpv, libtorrent, Claude and other names belong to their owners. They are named only to say what TorrentZ works with or can be used instead of. TorrentZ is not made by, connected with or approved by any of them, or by any torrent site.
 
 *Το TorrentZ είναι δωρεάν και παρέχεται «ως έχει», χωρίς εγγύηση, στο μέτρο που το επιτρέπει ο νόμος. Κατέβαζε και μοιράζου μόνο όσα έχεις δικαίωμα· η ευθύνη είναι δική σου. Οι ιστότοποι και όσοι μοιράζονται το ίδιο torrent βλέπουν τη διεύθυνση IP σου. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους· δεν υπάρχει σχέση ή έγκριση από αυτούς.*
