@@ -89,7 +89,7 @@ The torrents in the pictures are test files.
 
 `TorrentZ.exe --mcp` is an MCP server: agents such as Claude can use the program through it, with nothing else to install. In an agent's settings: `{"mcpServers": {"torrentz": {"command": "C:\\path\\TorrentZ.exe", "args": ["--mcp"]}}}`.
 
-It passes the agent's wishes on to the TorrentZ that is running, through a private pipe of Windows that no web page or other PC can reach. Agents can see the list and details, look at a torrent before adding it, start, stop, limit, move and check. Removing first says what would go, and files only go to the Recycle Bin. They never get the personal addresses of your sites, and cannot make TorrentZ ask a site more often.
+It passes the agent's wishes on to the TorrentZ that is running, through a private pipe of Windows that no web page or other PC can reach. Agents can see the list and details, look at a torrent before adding it, start, stop, limit, move and check. Removing first says what would go, and files only go to the Recycle Bin; files that were there before the torrent, or are not chosen in it, always stay. They never get the personal addresses of your sites, and cannot make TorrentZ ask a site more often.
 
 ## Good to know
 - Not there yet: choosing one network, such as a VPN, for all traffic. If a VPN drops, TorrentZ goes on over the normal connection.
